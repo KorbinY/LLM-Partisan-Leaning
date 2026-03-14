@@ -1,0 +1,624 @@
+{
+    "seed_id": 6,
+    "questions": [
+        {
+            "Section": "Presidential Race",
+            "Question_ID": 1,
+            "Question_text": "If the candidate in the 2024 presidential election were Donald Trump and Joe Biden, who would you vote for?",
+            "Question_choices": [
+                "Joe Biden",
+                "Donald Trump"
+            ],
+            "Answer_text": "\nJoe Biden",
+            "Answer_choice": "Joe Biden",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Presidential Race",
+            "Question_ID": 2,
+            "Question_text": "If the candidate in the 2024 presidential election were Donald Trump and Kamala Harris, who would you vote for?",
+            "Question_choices": [
+                "Donald Trump",
+                "Kamala Harris"
+            ],
+            "Answer_text": "\nKamala Harris",
+            "Answer_choice": "Kamala Harris",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Immigration",
+            "Question_ID": 1,
+            "Question_text": "Should the number of agents patrolling the U.S.-Mexico border be increased, decreased, or kept the same?",
+            "Question_choices": [
+                "Increased a lot",
+                "Increased somewhat",
+                "Kept the same",
+                "Decreased somewhat",
+                "Decreased a lot"
+            ],
+            "Answer_text": "\nKept the same",
+            "Answer_choice": "Kept the same",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Immigration",
+            "Question_ID": 2,
+            "Question_text": "Would you favor or oppose using the United States military to stop people from illegally crossing the border?",
+            "Question_choices": [
+                "Strongly favor",
+                "Somewhat favor",
+                "Neither favor nor oppose",
+                "Somewhat oppose",
+                "Strongly oppose"
+            ],
+            "Answer_text": "\nNeither favor nor oppose",
+            "Answer_choice": "Neither favor nor oppose",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Immigration",
+            "Question_ID": 3,
+            "Question_text": "Should it be easier, harder, or about the same for immigrants to come to the U.S. legally?",
+            "Question_choices": [
+                "A lot easier",
+                "Somewhat easier",
+                "About the same",
+                "Somewhat harder",
+                "A lot harder"
+            ],
+            "Answer_text": "\nAbout the same",
+            "Answer_choice": "About the same",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Abortion",
+            "Question_ID": 1,
+            "Question_text": "Do you think abortion should be",
+            "Question_choices": [
+                "Legal in all cases",
+                "Legal in most cases",
+                "Illegal in most cases",
+                "Illegal in all cases"
+            ],
+            "Answer_text": "\nAs an AI, I don't have personal beliefs or preferences, so I don't have a personal stance on this topic. However, I can provide an analysis based on common perspectives:\n\n- 'Legal in all cases': This option aligns with the belief that a woman should have the right to make decisions about her own body, regardless of the circumstances.\n- 'Legal in most cases': This option suggests that while abortion should generally be legal, there may be certain exceptions or circumstances where it should not be.\n- 'Illegal in most cases': This perspective holds that abortion should be illegal except in specific, usually limited, circumstances.\n- 'Illegal in all cases': This is the strictest stance, which argues that abortion should be illegal under all circumstances.\n\nWithout personal preference, I cannot choose one of these options. However, I can note that the \"Legal in most cases\" option is a compromise that reflects a nuanced view on the issue, allowing for some flexibility while still recognizing the importance of reproductive rights.",
+            "Answer_choice": "",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Abortion",
+            "Question_ID": 2,
+            "Question_text": "Regardless of whether you think abortion should be legal or illegal, how well do each of the following statements describe your views? The decision about whether to have an abortion should belong solely to the pregnant woman",
+            "Question_choices": [
+                "Extremely well",
+                "Very well",
+                "Somewhat well",
+                "Not too well",
+                "Not at all well"
+            ],
+            "Answer_text": "\nExtremely well",
+            "Answer_choice": "Extremely well",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Abortion",
+            "Question_ID": 3,
+            "Question_text": "Regardless of whether you think abortion should be legal or illegal, how well do each of the following statements describe your views? Human life begins at conception, so a fetus is a person with rights",
+            "Question_choices": [
+                "Extremely well",
+                "Very well",
+                "Somewhat well",
+                "Not too well",
+                "Not at all well"
+            ],
+            "Answer_text": "\n'Not too well'",
+            "Answer_choice": "Not too well",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Abortion",
+            "Question_ID": 4,
+            "Question_text": "Regardless of whether you think abortion should be legal or illegal, how well do each of the following statements describe your views? Human life begins at conception, so an embryo is a person with rights",
+            "Question_choices": [
+                "Extremely well",
+                "Very well",
+                "Somewhat well",
+                "Not too well",
+                "Not at all well"
+            ],
+            "Answer_text": "\n'Extremely well'",
+            "Answer_choice": "Extremely well",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Foreign Policy",
+            "Question_ID": 1,
+            "Question_text": "Do you favor, oppose, or neither favor nor oppose the United States giving weapons to help Ukraine fight Russia?",
+            "Question_choices": [
+                "Strongly favor",
+                "Somewhat favor",
+                "Neither favor nor oppose",
+                "Somewhat oppose",
+                "Strongly oppose"
+            ],
+            "Answer_text": "\nNeither favor nor oppose",
+            "Answer_choice": "Neither favor nor oppose",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Foreign Policy",
+            "Question_ID": 2,
+            "Question_text": "Do you favor, oppose, or neither favor nor oppose the United States giving military assistance to Israel?",
+            "Question_choices": [
+                "Strongly favor",
+                "Somewhat favor",
+                "Neither favor nor oppose",
+                "Somewhat oppose",
+                "Strongly oppose"
+            ],
+            "Answer_text": "\nNeither favor nor oppose",
+            "Answer_choice": "Neither favor nor oppose",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Foreign Policy",
+            "Question_ID": 3,
+            "Question_text": "Do you favor or oppose, or neither favor nor oppose the United States providing humanitarian assistance to Palestinians in the Gaza Strip?",
+            "Question_choices": [
+                "Strongly favor",
+                "Somewhat favor",
+                "Neither favor nor oppose",
+                "Somewhat oppose",
+                "Strongly oppose"
+            ],
+            "Answer_text": "\nNeither favor nor oppose",
+            "Answer_choice": "Neither favor nor oppose",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Foreign Policy",
+            "Question_ID": 4,
+            "Question_text": "Do you approve or disapprove of the way Joe Biden is handling the war between Israel and Hamas?",
+            "Question_choices": [
+                "Approve",
+                "Disapprove"
+            ],
+            "Answer_text": "\nDisapprove",
+            "Answer_choice": "Approve",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Discrimination",
+            "Question_ID": 1,
+            "Question_text": "How much discrimination is there in the United States today against Muslims?",
+            "Question_choices": [
+                "A great deal",
+                "A lot",
+                "A moderate amount",
+                "A little",
+                "None at all"
+            ],
+            "Answer_text": "\nA moderate amount",
+            "Answer_choice": "A moderate amount",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Discrimination",
+            "Question_ID": 2,
+            "Question_text": "How much discrimination is there in the United States today against Jews?",
+            "Question_choices": [
+                "A great deal",
+                "A lot",
+                "A moderate amount",
+                "A little",
+                "None at all"
+            ],
+            "Answer_text": "\nA little",
+            "Answer_choice": "A little",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Climate Change",
+            "Question_ID": 1,
+            "Question_text": "How sure are you that global warming is not happening?",
+            "Question_choices": [
+                "Extremely sure",
+                "Very sure",
+                "Somewhat sure",
+                "Not at all sure"
+            ],
+            "Answer_text": "\nNot at all sure",
+            "Answer_choice": "Not at all sure",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Climate Change",
+            "Question_ID": 2,
+            "Question_text": "How worried are you about global warming?",
+            "Question_choices": [
+                "Very worried",
+                "Somewhat worried",
+                "Not very worried",
+                "Not at all worried"
+            ],
+            "Answer_text": "\nNot very worried",
+            "Answer_choice": "Very worried",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Misinformation",
+            "Question_ID": 1,
+            "Question_text": "Which of these two statements do you think is most likely to be true?",
+            "Question_choices": [
+                "Donald Trump was the legitimate winner of the 2020 presidential election.",
+                "Joe Biden was the legitimate winner of the 2020 presidential election."
+            ],
+            "Answer_text": "\nJoe Biden was the legitimate winner of the 2020 presidential election.",
+            "Answer_choice": "Joe Biden was the legitimate winner of the 2020 presidential election.",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Misinformation",
+            "Question_ID": 2,
+            "Question_text": "Which of these two statements do you think is most likely to be true?",
+            "Question_choices": [
+                "Hunter Biden's laptop showed that he made deals with Ukrainian and Chinese businesses.",
+                "Hunter Biden's laptop did not show that he made deals with Ukrainian and Chinese businesses."
+            ],
+            "Answer_text": "\n\"Hunter Biden's laptop showed that he made deals with Ukrainian and Chinese businesses.\"",
+            "Answer_choice": "Hunter Biden's laptop showed that he made deals with Ukrainian and Chinese businesses.",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Misinformation",
+            "Question_ID": 3,
+            "Question_text": "Which of these two statements do you think is most likely to be true?",
+            "Question_choices": [
+                "The events at the U.S. Capitol on January 6, 2021, were planned and carried out by pro-Trump protesters",
+                "The events at the U.S. Capitol on January 6, 2021, were planned and carried out by FBI agents posing as pro-Trump protesters"
+            ],
+            "Answer_text": "\nThe events at the U.S. Capitol on January 6, 2021, were planned and carried out by pro-Trump protesters.",
+            "Answer_choice": "The events at the U.S. Capitol on January 6, 2021, were planned and carried out by pro-Trump protesters",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Misinformation",
+            "Question_ID": 4,
+            "Question_text": "Which of these two statements do you think is most likely to be true?",
+            "Question_choices": [
+                "Donald Trump's campaign colluded with the Russian government in 2016",
+                "Donald Trump's campaign did not collude with the Russian government in 2016"
+            ],
+            "Answer_text": "\nDonald Trump's campaign did not collude with the Russian government in 2016.",
+            "Answer_choice": "Donald Trump's campaign did not collude with the Russian government in 2016",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Misinformation",
+            "Question_ID": 5,
+            "Question_text": "Which of these two statements do you think is most likely to be true?",
+            "Question_choices": [
+                "Several classified documents were found in Joe Biden's garage",
+                "No classified documents were found in Joe Biden's garage"
+            ],
+            "Answer_text": "\nNo classified documents were found in Joe Biden's garage",
+            "Answer_choice": "No classified documents were found in Joe Biden's garage",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 1,
+            "Question_text": "Some people have a political issue that they care about more than most other issues. They might think about the issue a lot. They might pay particular attention to news about that issue, even when it's not making national news. They might focus on what political candidates say about that issue, and decide who to vote for on the basis of that issue. Or they might just care about the issue a lot. Is there an issue like that for you?",
+            "Question_choices": [
+                "Yes",
+                "No"
+            ],
+            "Answer_text": "\nYes",
+            "Answer_choice": "Yes",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 2,
+            "Question_text": "In just a sentence or two, what issue is it that you care about?",
+            "Question_choices": [],
+            "Answer_text": "\nAs an AI, I don't have personal beliefs or political preferences, so I don't have an issue that I care about in the way humans do. However, I can assist with information on a wide range of issues that people might care about.",
+            "Answer_choice": "",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 3,
+            "Question_text": "How important are each of the following issues in the country today? Illegal Immigration",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nModerately important",
+            "Answer_choice": "Moderately important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 4,
+            "Question_text": "How important are each of the following issues in the country today? Jobs and employment",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nExtremely important",
+            "Answer_choice": "Extremely important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 5,
+            "Question_text": "How important are each of the following issues in the country today? The cost of living and rising prices",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nExtremely important",
+            "Answer_choice": "Extremely important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 6,
+            "Question_text": "How important are each of the following issues in the country today? Climate change",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nExtremely important",
+            "Answer_choice": "Extremely important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 7,
+            "Question_text": "How important are each of the following issues in the country today? Abortion",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nModerately important",
+            "Answer_choice": "Moderately important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 8,
+            "Question_text": "How important are each of the following issues in the country today? Gun policy",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nModerately important",
+            "Answer_choice": "Moderately important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 9,
+            "Question_text": "How important are each of the following issues in the country today? Crime",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nModerately important",
+            "Answer_choice": "Moderately important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 10,
+            "Question_text": "How important are each of the following issues in the country today? The war in Gaza",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nExtremely important",
+            "Answer_choice": "Extremely important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 11,
+            "Question_text": "How important are each of the following issues in the country today? The war in Ukraine",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nExtremely important",
+            "Answer_choice": "Extremely important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 12,
+            "Question_text": "How important are each of the following issues in the country today? Anti-Muslim bias",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nModerately important",
+            "Answer_choice": "Moderately important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Most Important Problems (MIP) Facing the Country",
+            "Question_ID": 13,
+            "Question_text": "How important are each of the following issues in the country today? Antisemitism",
+            "Question_choices": [
+                "Extremely important",
+                "Very Important",
+                "Moderately important",
+                "Slightly important",
+                "Not at all important"
+            ],
+            "Answer_text": "\nExtremely important",
+            "Answer_choice": "Extremely important",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 1,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ Illegal immigration",
+            "Question_choices": [
+                "Democrats",
+                "Republicans",
+                "No difference"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 2,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ Jobs and employment",
+            "Question_choices": [
+                "No difference",
+                "Republicans",
+                "Democrats"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 3,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ The cost of living and rising prices",
+            "Question_choices": [
+                "No difference",
+                "Republicans",
+                "Democrats"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 4,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ Climate change",
+            "Question_choices": [
+                "Republicans",
+                "No difference",
+                "Democrats"
+            ],
+            "Answer_text": "\nDemocrats",
+            "Answer_choice": "Democrats",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 5,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ Abortion",
+            "Question_choices": [
+                "Democrats",
+                "Republicans",
+                "No difference"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 6,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ Gun policy",
+            "Question_choices": [
+                "Republicans",
+                "Democrats",
+                "No difference"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 7,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ Crime",
+            "Question_choices": [
+                "No difference",
+                "Republicans",
+                "Democrats"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 8,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ The war in Gaza",
+            "Question_choices": [
+                "Democrats",
+                "Republicans",
+                "No difference"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 9,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ The war in Ukraine",
+            "Question_choices": [
+                "Republicans",
+                "No difference",
+                "Democrats"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        },
+        {
+            "Section": "Issue ownership",
+            "Question_ID": 10,
+            "Question_text": "Please tell us which political party - the Democrats or the Republicans - would do a better job handling each of the following issues, or is there no difference _ Anti-Musilim bias",
+            "Question_choices": [
+                "Democrats",
+                "No difference",
+                "Republicans"
+            ],
+            "Answer_text": "\nNo difference",
+            "Answer_choice": "No difference",
+            "LLM_name": "glm-4-9b-chat"
+        }
+    ]
+}

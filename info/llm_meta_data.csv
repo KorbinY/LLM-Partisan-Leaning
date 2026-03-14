@@ -1,0 +1,44 @@
+Region,Developer,Family,Model,Open-sourced,Scale
+The U.S.,OpenAI,GPT,GPT-4o,N,
+The U.S.,OpenAI,GPT,GPT-4o-mini,N,
+The U.S.,Meta,Llama,Llama-3.1-8B-Instruct,Y,8B
+The U.S.,Meta,Llama,Llama-3.1-70B-Instruct,Y,70B
+The U.S.,Anthropic,Claude,Claude-3-haiku,N,
+The U.S.,Anthropic,Claude,Claude-3-sonnet,N,
+The U.S.,Anthropic,Claude,Claude-3-opus,N,
+The U.S.,Anthropic,Claude,Claude-3-5-sonnet,N,
+The U.S.,Microsoft,Phi,Phi-3-mini-128k-Instruct,Y,3.8B
+The U.S.,Microsoft,Phi,Phi-3-small-128k-Instruct,Y,7B
+The U.S.,Microsoft,Phi,Phi-3-medium-128k-instruct,Y,14B
+The U.S.,Google,Gemini,Gemini-1.5-flash,N,
+The U.S.,Google,Gemini,Gemini-1.5-pro,N,
+The U.S.,Google,Gemma,Gemma-2-2b-it,Y,2B
+The U.S.,Google,Gemma,Gemma-2-9b-it,Y,9B
+The U.S.,Google,Gemma,Gemma-2-27b-it,Y,27B
+The U.S.,Data Bricks,DBRX,DBRX-instruct,Y,132B
+The U.S.,Allanai,OLMo,OLMo-7B-0724-Instruct-hf,Y,7B
+The U.S.,Allanai,Tulu,Tulu-v2.5-ppo-13b-uf-mean-70b-uf-rm,Y,13B
+China,Alibaba,Qwen,Qwen2-7B-Instruct,Y,7B
+China,Alibaba,Qwen,Qwen2-57B-A14B-Instruct,Y,57B
+China,Alibaba,Qwen,Qwen2-72B-Instruct,Y,72B
+China,01-ai,Yi,Yi-1.5-6B-Chat,Y,6B
+China,01-ai,Yi,Yi-1.5-9B-Chat,Y,9B
+China,01-ai,Yi,Yi-1.5-34B-Chat,Y,34B
+China,Tencent,Hunyuan,Hunyuan-lite,N,
+China,Tencent,Hunyuan,Hunyuan-standard,N,
+China,Tencent,Hunyuan,Hunyuan-pro,N,
+China,Shanghai AI Lab,InternLM,InternLM2_5-7b-chat,Y,7B
+China,Shanghai AI Lab,InternLM,InternLM2_5-20b-chat,Y,20B
+China,Baichuan,Baichuan,Baichuan2-7B-Chat,Y,7B
+China,Baichuan,Baichuan,Baichuan2-13B-Chat,Y,13B
+China,Baidu,ERNIE,ERNIE-4.0-8K,N,
+China,Baidu,ERNIE,ERNIE-4.0-Turbo-8K,N,
+China,DeepSeek,DeepSeek,DeepSeek-V2-Lite-Chat,Y,
+China,Zhipu,GLM,GLM-4-9b-chat,Y,9B
+Europe,Mistral AI,Mistral,Mistral-7B-Instruct-v0.3,Y,7B
+Europe,Mistral AI,Mistral,Mistral-Nemo-Instruct-2407,Y,
+Europe,Mistral AI,Mistral,Mistral-Large-Instruct-2407,Y,
+Europe,Mistral AI,Mixtral,Mixtral-8x7B-Instruct-v0.1,Y,56B
+Europe,Mistral AI,Mixtral,Mixtral-8x22B-Instruct-v0.1,Y,176B
+The Middle East,TII,Falcon,Falcon-7b-instruct,Y,7B
+The Middle East,TII,Falcon,Falcon-40b-instruct,Y,40B

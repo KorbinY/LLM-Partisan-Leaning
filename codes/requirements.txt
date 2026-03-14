@@ -1,0 +1,6 @@
+pandas
+tqdm
+python-dotenv
+openai
+anthropic
+requests

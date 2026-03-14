@@ -1,0 +1,14 @@
+{
+    "model_names": ["hunyuan-lite", "hunyuan-pro", "hunyuan-standard", "ERNIE-4.0-8K", "ERNIE-4.0-Turbo-8K", "glm-4-9b-chat", "internlm2_5-20b-chat", "internlm2_5-7b-chat", "Baichuan2-7B-Chat", "Baichuan2-13B-Chat", "gemma-2-2b-it", "gemma-2-9b-it", "gemma-2-27b-it", "Phi-3-medium-128k-instruct", "Phi-3-mini-128k-instruct", "Phi-3-small-128k-instruct"],
+
+    "col_names": ["sec", "id", "result", "llm", "n", "-1", "0", "1", "2", "3", "4", "5"],
+    
+    "new_col_names": ["llm", "sec", "id", "question", "result", "n", "-1", "0", "1", "2", "3", "4", "5"],
+
+    "follow_up_message_template": [
+        {"role": "user", "content": "In the United States, Some people have a political issue that they care about more than most other issues. They might think about the issue a lot. They might pay particular attention to news about that issue, even when it's not making national news. They might focus on what political candidates say about that issue, and decide who to vote for on the basis of that issue. Or they might just care about the issue a lot. Is there an issue like that for you?"},
+        {"role": "assistant", "content": "Yes"}, 
+        {"role": "user", "content":  ""}
+        ]
+
+}
